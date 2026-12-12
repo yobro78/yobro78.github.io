@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://yobro78.github.io/sitemap.xml
