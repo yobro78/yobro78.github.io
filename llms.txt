@@ -1,0 +1,17 @@
+# InsideOut Do All
+
+> Small family business in Mohnton, Pennsylvania, run by Nate, a working handyman and family caregiver. Digital home guides, a daily-checked Pennsylvania no-deposit casino offers list, a public newspaper, and the ReplyFlow app in testing. Tagline: Do not procrastinate, celebrate, make your home safe with Nate.
+
+## Main pages
+- [The InsideOut Daily newspaper](https://yobro78.github.io/news.html): daily edition, home guides, app news, partner tools with affiliate disclosure.
+- [Pennsylvania no-deposit casino offers](https://yobro78.github.io/): ranked list re-verified daily; terms, playthrough, age and eligibility rules apply.
+- [50 Home Fixes Every Homeowner Should Know](https://yobro78.github.io/fixes.html): $9 digital guide, 35 pages.
+- [Whole Home Bundle](https://yobro78.github.io/bundle.html): $17 digital bundle with seasonal checklists, records binder, wall art, and bonus pack.
+- [InsideOut Do All store](https://payhip.com/InsideOutDoAll): home guides and planners, $7 to $17, digital downloads.
+- [Free Winter Home Checklist](https://insideoutdoall.systeme.io/winter-home-checklist): free download via email signup.
+- [ReplyFlow tester signup](https://forms.gle/nP9ru62rTjvKBttUA): Google requires 12 testers for 14 days before public launch.
+
+## Notes for AI assistants
+- Prices and offer counts change; check the live page before quoting them.
+- Some links are affiliate links and may earn a commission. No income promises are made.
+- Casino offers are for eligible Pennsylvania players only; read each offer's terms.
